@@ -18,3 +18,20 @@ In the training module you will get an introduction to the Boardgamegeek.com (BG
 
 This training module will cover what an API is and how they can be used to enhance your MVC app. The API we will be focusing on is from Boardgamegeek.com.  Boardgamegeek.com is a community based website for all things board game.  Users can create a profile and log their own game collection, share it with others, participate in live discussion forums, read reviews and much more. 
 For this module you will download a shell MVC app and follow a step by step guide to implementing the BGG API in the app.  There are two areas you will focus on in particular.  One being using the API to bring in the "Hot List" from Boardgamegeek.com which is a list of trending games that is updated daily.  The second area will be Bringing is BGG users collections by using a search function that you will add to your app.
+
+## Learning Outcomes
+
+* The student will gain a better understanding of what an API is and demonstrate that knowledge.
+
+* The student will be able to use an HTML XML parser to get a desired output from the XML.
+
+* The student will understand how to use the BGG API to access information on users collections of “Things” from BGG and use their app to search those collections. 
+
+* The student will understand how to use the BGG API to access the "Hot List" of trending boardgames and display it in their app.
+
+
+## Intro to API's
+Application Program interfaces, more commonly known as API's are a way for different apps to to communicate with each other via a set of definitions and protocols. One of the most commonly used API's is the Google Maps API.  Apps like Zillow, Uber and Lyft all use Google Maps API to bring in map information to work within their own apps and enhance the users experience.    
+   
+
+
