@@ -25,13 +25,17 @@ For this module you will download a shell MVC app and follow a step by step guid
 
 * The student will be able to use an HTML XML parser to get a desired output from the XML.
 
-* The student will understand how to use the BGG API to access information on users collections of “Things” from BGG and use their app to search those collections. 
+* The student will understand how to use the BGG API to query the BGG database for information on users collections of “Things” from BGG and use their app to search those collections by user name. 
 
 * The student will understand how to use the BGG API to access the "Hot List" of trending boardgames and display it in their app.
 
 
 ## Intro to API's
-Application Program interfaces, more commonly known as API's are a way for different apps to to communicate with each other via a set of definitions and protocols. One of the most commonly used API's is the Google Maps API.  Apps like Zillow, Uber and Lyft all use Google Maps API to bring in map information to work within their own apps and enhance the users experience.    
+Application Program interfaces, more commonly known as API's are a way for different apps to to communicate with each other via a set of definitions and protocols. One of the most commonly used API's is the Google Maps API.  Apps like Zillow, Uber and Lyft all use Google Maps API to bring in map information to work within their own apps and enhance the users experience. 
+
+## What is accessible with the BGG API?
+
+The BGG API allows access to a wealth of board game information.     
    
 
 
