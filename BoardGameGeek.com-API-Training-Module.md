@@ -105,7 +105,7 @@ The view will be how the application displays the model once the API has pulled 
 </div>  
 ```
 
-We will create a second view for the "HotList" games.
+We will create a second view for the "HotList" games.  This will be displayed in a tabled list.
 Add another view to your Views/Home folder and name it HotList.cshtml.  Paste the following code into the view:
 
 ```
