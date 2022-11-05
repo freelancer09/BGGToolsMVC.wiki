@@ -33,11 +33,39 @@ For this module you will download a shell MVC app and follow a step by step guid
 ## Intro to API's
 Application Program interfaces, more commonly known as API's are a way for different apps to to communicate with each other via a set of definitions and protocols. As an example, one of the most commonly used API's is the Google Maps API.  Apps like Zillow, Uber and Lyft all use the Google Maps API to bring in map information to work within their own apps and enhance the users experience.
 API's also offer a level of security because the data on the application users device is never fully exposed and that is the same for the server the API is accessing. Data is transferred in small packets that share only what is necessary.
-The value of API's has become apparent and in many cases comprise are large amount of business' revenue.    
+The value of API's has become apparent and in many cases comprise are large amount of business' revenue. 
 
-## What is accessible with the BGG API?
+## Let's begin by downloading the shell applications here:    
 
-The BGG API allows access to a broad spectrum of board game information.     
+## Creating a model to display games.
+
+The BGG API allows access to a broad spectrum of board game information.  In this module focus the focus will be on just two of the many accessible parts of BGG.  We will start with the game objects themselves.
+
+ The BGG database contains objects that represent physical games.  They refer to these objects as "Things".  Things can include, board games, expansions, accessories, video games, books and periodicals. BGG users can create their own collections of board games and store them as things in the BGG database.
+
+Begin by creating a new class and name it Thing.cs.  Use the following properties for the Thing model:    
+
+        public int ThingId { get; set; }
+
+        public string Name { get; set; }
+
+        public string YearPublished { get; set; }
+
+        public string Thumbnail { get; set; }
+
+        public string Image { get; set; }
+
+        public string Description { get; set; }
+
+        public int MinPlayers { get; set; }
+
+        public int MaxPlayers { get; set; }
+
+        public int MinPlayTime { get; set; }
+        
+        public int MaxPlayTime { get; set; }
+
+        public int MinAge { get; set; }            
    
 
 
