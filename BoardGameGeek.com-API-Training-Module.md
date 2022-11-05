@@ -37,7 +37,7 @@ The value of API's has become apparent and in many cases comprise are large amou
 
 ## Let's begin by downloading the shell applications here:    
 
-## Creating a model to display games.
+## Creating a model to store a "Thing".
 
 The BGG API allows access to a broad spectrum of board game information.  In this module focus the focus will be on just two of the many accessible parts of BGG.  We will start with the game objects themselves.
 
@@ -67,5 +67,70 @@ Begin by creating a new class and name it Thing.cs.  Use the following propertie
 
         public int MinAge { get; set; }            
    
+## Creating the views for your application
 
+The view will be how the application displays the model once the API has pulled in the data from BGG.  Add a new view to you Views/Home folder and name the view Thing.cshtml.  Paste the following code in Thing.cshtml:
 
+```
+@using BGGToolsMvC.Models
+@model Thing
+@{
+    ViewData["Title"] = Model.Name;
+}
+
+<header class="jumbotron">
+    <h1>@Model.Name</h1> (@Model.YearPublished)
+</header>
+
+<hr />
+
+<div class="row">
+    <div class="col-md-4 border">
+        @Model.MinPlayers - @Model.MaxPlayers Players
+    </div>
+    <div class="col-md-4 border">
+        @Model.MinPlayTime - @Model.MaxPlayTime Min
+    </div>
+    <div class="col-md-4 border">
+        Age: @Model.MinAge +
+    </div>
+</div>
+<div class="row">
+    <div class="col-md-4 border">
+        <img src="@Model.Image" class="img-fluid" />
+    </div>
+    <div class="col-md-8 border">
+        @Model.Description
+    </div>
+</div>  
+```
+
+We will create a second view for the "HotList" games.
+Add another view to your Views/Home folder and name it HotList.cshtml.  Paste the following code into the view:
+
+```
+@using BGGToolsMvC.Models
+@model IEnumerable<Thing>
+@{
+    ViewData["Title"] = "Hot List";
+}
+
+<header class="jumbotron">
+    <h1>@ViewData["Title"]</h1>
+</header>
+<table class="table table-hover table-responsive">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Published</th>
+    </tr>
+    @foreach (Thing thing in Model)
+    {
+        <tr>
+            <td><a asp-area="" asp-controller="Home" asp-action="Thing" asp-route-id="@thing.ThingId">@thing.ThingId</a></td>
+            <td>@thing.Name</td>
+            <td>@thing.YearPublished</td>
+        </tr>
+    }
+</table>
+```
