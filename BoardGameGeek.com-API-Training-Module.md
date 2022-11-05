@@ -31,11 +31,13 @@ For this module you will download a shell MVC app and follow a step by step guid
 
 
 ## Intro to API's
-Application Program interfaces, more commonly known as API's are a way for different apps to to communicate with each other via a set of definitions and protocols. One of the most commonly used API's is the Google Maps API.  Apps like Zillow, Uber and Lyft all use Google Maps API to bring in map information to work within their own apps and enhance the users experience. 
+Application Program interfaces, more commonly known as API's are a way for different apps to to communicate with each other via a set of definitions and protocols. As an example, one of the most commonly used API's is the Google Maps API.  Apps like Zillow, Uber and Lyft all use the Google Maps API to bring in map information to work within their own apps and enhance the users experience.
+API's also offer a level of security because the data on the application users device is never fully exposed and that is the same for the server the API is accessing. Data is transferred in small packets that share only what is necessary.
+The value of API's has become apparent and in many cases comprise are large amount of business' revenue.    
 
 ## What is accessible with the BGG API?
 
-The BGG API allows access to a wealth of board game information.     
+The BGG API allows access to a broad spectrum of board game information.     
    
 
 
