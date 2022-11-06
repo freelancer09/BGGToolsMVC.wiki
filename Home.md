@@ -119,7 +119,7 @@ For this training module you will download a shell ASP.NET Core MVC app and foll
 
 # Training Module Assessment
 
-We have provided a 10 question quiz to a assess your understanding of the learning outcomes.
+We have provided a 10 question quiz to assess your understanding of the learning outcomes.
 
 [Take the quiz](https://forms.gle/6vwgsvHYyEoC8pQS9)
 
