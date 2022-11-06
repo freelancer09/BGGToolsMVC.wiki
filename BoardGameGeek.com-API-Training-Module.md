@@ -123,8 +123,8 @@ This function creates a list of type THING to store our hot list and sends it to
 
 Next we will create our Views/Home/HotList.cshtml
 
-```html+razor
-        @using BGGToolsMvC.Models
+```HTML+Razor
+@using BGGToolsMvC.Models
         @model IEnumerable<Thing>
 
         <h1>@ViewData["Title"]</h1>
