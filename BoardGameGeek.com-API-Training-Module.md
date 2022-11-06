@@ -48,7 +48,7 @@ The BGG database contains objects that represent physical games.  They refer to 
 
 Begin by editing Models/Thing.cs.  This is some of the information available to us in the API. We will only be using part of what is offered in this demonstration. Use the following code for the Thing model:
     
-```c++
+```csharp
         public int ThingId { get; set; }
 
         public string Name { get; set; }
@@ -70,6 +70,7 @@ Begin by editing Models/Thing.cs.  This is some of the information available to 
         public int MaxPlayTime { get; set; }
 
         public int MinAge { get; set; }            
+```
 
 ## Creating a Hot List page
 
