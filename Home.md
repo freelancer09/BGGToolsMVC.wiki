@@ -24,7 +24,6 @@ The BGG XML API allows access to a broad spectrum of board game information. The
 [BGG XML API Terms of Use](https://boardgamegeek.com/wiki/page/XML_API_Terms_of_Use#)
 
 # BGG XML API Syntax
-For all of the parameters mentioned below, the first parameter you list follows a ? (question mark), and each subsequent parameter follows an & (ampersand).
 
 ## Root Path
 API queries can be made on any of the following domains:
@@ -32,6 +31,14 @@ API queries can be made on any of the following domains:
 * https://rpggeek.com/xmlapi2/
 * https://videogamegeek.com/xmlapi2/
 * https://api.geekdo.com/xmlapi2/
+
+## Commands
+For all of the parameters mentioned below, the first parameter you list follows a ? (question mark), and each subsequent parameter follows an & (ampersand).
+
+### THING Items
+Base URL: /xmlapi2/thing?parameters
+
+
 
 
 # Training Module
