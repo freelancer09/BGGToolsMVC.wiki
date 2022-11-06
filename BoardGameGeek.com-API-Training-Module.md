@@ -125,24 +125,24 @@ Next we will create our Views/Home/HotList.cshtml
 
 ```HTML+Razor
 @using BGGToolsMvC.Models
-        @model IEnumerable<Thing>
+@model IEnumerable<Thing>
 
-        <h1>@ViewData["Title"]</h1>
-        <table class="table table-hover table-responsive">
-            <tr>
-                <th>ID</th>
-                <th>Name</th>
-                <th>Published</th>
-            </tr>
-            @foreach (Thing thing in Model)
-            {
-                <tr>
-                    <td>@thing.ThingId</td>
-                    <td>@thing.Name</td>
-                    <td>@thing.YearPublished</td>
-                </tr>
-            }
-        </table>
+<h1>@ViewData["Title"]</h1>
+<table class="table table-hover table-responsive">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Published</th>
+    </tr>
+    @foreach (Thing thing in Model)
+    {
+        <tr>
+            <td>@thing.ThingId</td>
+            <td>@thing.Name</td>
+            <td>@thing.YearPublished</td>
+        </tr>
+    }
+</table>
 ```
    
 ## Creating the views for your application
