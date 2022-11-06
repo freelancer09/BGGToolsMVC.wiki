@@ -106,7 +106,7 @@ Further down in Controllers/HomeController.cs we will modify the HotList() metho
         }
 ```
 
-This function creates a list of type THING to store our hot list and sends it to the view. First the API URL for [the hot list](https://api.geekdo.com/xmlapi2/hot) is loaded into a XmlDocument object. You can visit the URL in your web browser to see how the information is stored. We then loop through all nodes in the XmlDocument to add them to our list of THING, checking for problematic null values. 
+This function creates a list of type THING to store our hot list and sends it to the view. First the API URL for [the hot list](https://api.geekdo.com/xmlapi2/hot) is loaded into a XmlDocument object. You can visit the URL in your web browser to see how the information is stored. We then loop through all nodes in the XmlDocument to add them to our list of THING, checking for problematic null values. The SelectNodes() method accepts a XPath argument to filter the XML tags.
 
 Next we will create our Views/Home/HotList.cshtml
 
@@ -173,7 +173,7 @@ Now that our hot list works, we want to be able to view more information on a sp
         }
 ```
 
-This code should look similar to the code for the HotList() function we added earlier. Instead of a list, this time we are only calling the API for a single thing and sending it to the view. We call the API URL [(example)](https://api.geekdo.com/xmlapi2/thing?id=316554) and load it into a XmlDocument object. We then look through the nodes in the XmlDocument and add the needed information to our thing. Some information from the API is stored inside XML tags while others are stored with XML attributes and requires a different syntax to parse. If you look closely at the example API call you will see the difference. Additionally, we are adding a custom route for this view.
+This code should look similar to the code for the HotList() function we added earlier. Instead of a list, this time we are only calling the API for a single thing and sending it to the view. We call the API URL [(example)](https://api.geekdo.com/xmlapi2/thing?id=316554) and load it into a XmlDocument object. We then look through the nodes in the XmlDocument and add the needed information to our thing. The SelectNodes() method accepts a XPath argument to filter the XML tags. Some information from the API is stored inside XML tags while others are stored with XML attributes and requires a different syntax to parse. If you look closely at the example API call you will see the difference. Additionally, we are adding a custom route for this view.
 
 Add the following code for Views/Home/Thing.cshtml.
 
