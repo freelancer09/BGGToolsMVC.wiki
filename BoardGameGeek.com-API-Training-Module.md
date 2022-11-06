@@ -82,7 +82,7 @@ namespace BGGToolsMvC.Models
 
 On BGG, the Hot List displays the top 50 trending games for the day. Using the API, we will create a table on our page to display this information.
 
-In Controllers/HomeController.cs we will add a const to make referring to the API URL easier going forward. All API calls are started at this URL with any additional call information appended.
+In our program, all API calls are handled in the HomeController and then handed off to the view. In Controllers/HomeController.cs we will add a const to make referring to the API URL easier going forward. All API calls are started at this URL with any additional call information appended.
 
 ```csharp
         public class HomeController : Controller
@@ -90,6 +90,33 @@ In Controllers/HomeController.cs we will add a const to make referring to the AP
             private IWebHostEnvironment Environment;
 
             const string BGG_API_URL = "https://api.geekdo.com/xmlapi2/";
+```
+
+Further down in Controllers/HomeController.cs we will modify the HotList() function.
+
+```csharp
+        public IActionResult HotList()
+        {
+            List<Thing> things = new List<Thing>();
+
+            XmlDocument doc = new XmlDocument();
+            doc.Load(string.Concat(BGG_API_URL, "hot"));
+
+            foreach (XmlNode node in doc.SelectNodes("/items/item"))
+            {
+                string year = "N/A";
+                if (node["yearpublished"] != null)
+                    year = node["yearpublished"].GetAttribute("value");
+                
+                things.Add(new Thing
+                {
+                    ThingId = int.Parse(node.Attributes["id"].InnerText),
+                    Name = node["name"].GetAttribute("value"),
+                    YearPublished = year
+                });
+            }
+            return View(things);
+        }
 ```
    
 ## Creating the views for your application
