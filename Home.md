@@ -16,6 +16,8 @@ The BGG XML API allows access to a broad spectrum of board game information. The
 
 [Learn more about the BGG XML API](https://boardgamegeek.com/wiki/page/BGG_XML_API2)
 
+[BGG XML API Terms of Use](https://boardgamegeek.com/wiki/page/XML_API_Terms_of_Use#)
+
 # Introduction to XPath
 XPath (XML Path Language) is an expression language that supports the query of XML documents. It was defined by the World Wide Web Consortium (W3C). It is used to compute values from the context of an XML document and is supported in many programming languages including C# and JavaScript.
 
