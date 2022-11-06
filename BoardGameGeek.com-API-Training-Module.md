@@ -120,6 +120,30 @@ Further down in Controllers/HomeController.cs we will modify the HotList() funct
 ```
 
 This function creates a list of type THING to store our hot list and sends it to the view. First the API URL for [the hot list](https://api.geekdo.com/xmlapi2/hot) is loaded into a XmlDocument object. You can visit the URL in your web browser to see how the information is stored. We then loop through all nodes in the XmlDocument to add them to our list of THING, checking for problematic null values. 
+
+Next we will create our Views/Home/HotList.cshtml
+
+```html+razor
+        @using BGGToolsMvC.Models
+        @model IEnumerable<Thing>
+
+        <h1>@ViewData["Title"]</h1>
+        <table class="table table-hover table-responsive">
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Published</th>
+            </tr>
+            @foreach (Thing thing in Model)
+            {
+                <tr>
+                    <td>@thing.ThingId</td>
+                    <td>@thing.Name</td>
+                    <td>@thing.YearPublished</td>
+                </tr>
+            }
+        </table>
+```
    
 ## Creating the views for your application
 
