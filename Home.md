@@ -11,7 +11,7 @@ The value of API's has become apparent and in many cases comprise are large amou
 # Training Module
 For this training module you will download a shell ASP.NET Core MVC app and follow a step by step guide to implement the BGG API in the app.
 
-
+[Get started here.](https://github.com/freelancer09/BGGToolsMVC/wiki/BGG-API-Training-Module)
 
 # Training Module Assessment
 
