@@ -2,9 +2,7 @@
 
 In the training module you will get an introduction to the Boardgamegeek.com (BGG) API.
 
-This training module will cover how the BGG API can be used to enhance your ASP.net Core MVC app. The API we will be focusing on is from Boardgamegeek.com.  Boardgamegeek.com is a community based website for all things board game.  Users can create a profile and log their own game collection, share it with others, participate in live discussion forums, read reviews and much more.
- 
-For this module you will download a shell MVC app and follow a step by step guide to implementing the BGG API in the app.  There are two areas you will focus on in particular.  One being using the API to bring in the hot list from Boardgamegeek.com, which is a list of trending games that is updated daily.  The second area will be bringing in BGG users collections by using a search function that you will add to your app.
+This training module will cover how the BGG API can be used to enhance your ASP.net Core MVC app. For this module you will download a shell MVC app and follow a step by step guide to implementing the API in the app.  There are two areas you will focus on in particular.  One being using the API to bring in the hot list from BGG, which is a daily updated list of trending games.  The second area will be bringing in BGG users' collections by using a search function that you will add to your app.
 
 # Requirements
 
