@@ -93,7 +93,7 @@ In our program, all API calls are handled in the HomeController and then handed 
             const string BGG_API_URL = "https://api.geekdo.com/xmlapi2/";
 ```
 
-Further down in Controllers/HomeController.cs we will modify the HotList() function.
+Further down in Controllers/HomeController.cs we will modify the HotList() method.
 
 ```csharp
         public IActionResult HotList()
@@ -154,7 +154,7 @@ At this point you should be able to run the program and navigate to the Hot List
 
 ## Creating a "thing" detail page
 
-Now that our Hot List works, we want to be able to view more information on a specific board game. Return to Controllers/HomeController.cs and modify and code for the Thing() function.
+Now that our Hot List works, we want to be able to view more information on a specific board game. Return to Controllers/HomeController.cs and modify and code for the Thing() method.
 
 ```csharp
         [Route("Home/Thing/{id}")]
@@ -223,3 +223,55 @@ Similar to our Hot List view, this loads the thing we created in the HomeControl
 We can test the thing detail page by running the application and navigating to /home/thing/316554 in the web browser. The number on the end corresponds to a ThingID in the BGG database.
 
 ![image](https://user-images.githubusercontent.com/77300086/200151443-8917d5e6-3baf-41ae-a6d9-2d60c4bd9632.png)
+
+## Creating a collection view page
+
+The final view we will demonstrate is a user collection. Return to Controllers/HomeController.cs and modify the CollectionView() method.
+
+```csharp
+        [HttpGet]
+        public IActionResult CollectionView(string userName = null)
+        {
+            if (userName == null)
+                return View();
+           
+            else 
+            {
+                List<Thing> things = new List<Thing>();
+
+                XmlDocument doc = new XmlDocument();
+                doc.Load(string.Concat(BGG_API_URL, "collection?username=", userName));
+
+                if (doc.DocumentElement.Name == "items")
+                {
+                    foreach (XmlNode node in doc.SelectNodes("/items/item"))
+                    {
+                        string year = "N/A";
+                        if (node["yearpublished"] != null)
+                            year = node["yearpublished"].InnerText;
+
+                        things.Add(new Thing
+                        {
+                            ThingId = int.Parse(node.Attributes["objectid"].InnerText),
+                            Name = node["name"].InnerText,
+                            YearPublished = year
+                        });
+                    }
+                    ViewBag.UserName = userName;
+                }
+                else if (doc.DocumentElement.Name == "errors")
+                {
+                    string errorMessage = null;
+                    foreach (XmlNode node in doc.SelectNodes("/errors/error"))
+                        errorMessage += node["message"].InnerText + " ";
+                    
+                    ViewBag.ErrorMessage = errorMessage;
+                }
+                else if (doc.DocumentElement.Name == "message")
+                    ViewBag.ErrorMessage = doc.DocumentElement.InnerText;
+                
+                return View(things);
+            }
+        }
+```
+
