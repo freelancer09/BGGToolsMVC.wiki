@@ -27,6 +27,10 @@ This training module will cover how the BGG API can be used to enhance your ASP.
 * Open Visual Studio.
 * Open the downloaded application. 
 
+# Video walk-through
+
+A video walk-through of this training model is available [here.](https://www.screencast.com/t/uFiEgbCKSk)
+
 # Creating a model to store a "thing"
 
 The BGG API allows access to a broad spectrum of board game information.  In this module focus the focus will be on just two of the many accessible parts of BGG.  We will start with the game objects themselves.
