@@ -84,7 +84,7 @@ On BGG, the Hot List displays the top 50 trending games for the day. Using the A
 
 In Controllers/HomeController.cs we will add a const to make referring to the API URL easier going forward. All API calls are started at this URL with any additional call information appended.
 
-```
+```csharp
         public class HomeController : Controller
         {
             private IWebHostEnvironment Environment;
