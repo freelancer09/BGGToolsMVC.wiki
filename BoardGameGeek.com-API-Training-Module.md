@@ -79,7 +79,7 @@ namespace BGGToolsMvC.Models
 }            
 ```
 
-## Creating a Hot List page
+## Creating a hot list page
 
 On BGG, the hot list displays the top 50 trending games for the day. Using the API, we will create a table on our page to display this information.
 
@@ -332,3 +332,4 @@ First we check if a userName was already submitted. If so, we check if a ErrorMe
 
 ![image](https://user-images.githubusercontent.com/77300086/200152137-c59410e1-f59a-4133-9c9d-3ee83619c6f6.png)
 
+Try to modify the hot list page to also link to the thing detail page!
