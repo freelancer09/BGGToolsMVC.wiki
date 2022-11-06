@@ -14,6 +14,11 @@ The value of APIs has become apparent and in some cases comprise a large amount 
 
 The BGG API allows access to a broad spectrum of board game information. The BGG database contains objects that represent physical games. They refer to these objects as "things". Things can include, board games, expansions, accessories, video games, books and periodicals. 
 
+# Introduction to XPath
+XPath (XML Path Language) is an expression language that supports the query of XML documents. It was defined by the World Wide Web Consortium (W3C). It is used to compute values from the context of an XML document and is supported in many programming languages including C# and JavaScript.
+
+[Learn more about XPath](https://www.w3schools.com/xml/xpath_intro.asp)
+
 # Training Module
 For this training module you will download a shell ASP.NET Core MVC app and follow a step by step guide to implement the BGG API in the app.
 
