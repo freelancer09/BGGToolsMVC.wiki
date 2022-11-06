@@ -18,7 +18,7 @@ In the training module you will get an introduction to the Boardgamegeek.com (BG
 
 This training module will cover what an API is and how they can be used to enhance your ASP.net Core MVC app. The API we will be focusing on is from Boardgamegeek.com.  Boardgamegeek.com is a community based website for all things board game.  Users can create a profile and log their own game collection, share it with others, participate in live discussion forums, read reviews and much more.
  
-For this module you will download a shell MVC app and follow a step by step guide to implementing the BGG API in the app.  There are two areas you will focus on in particular.  One being using the API to bring in the "Hot List" from Boardgamegeek.com which is a list of trending games that is updated daily.  The second area will be bringing in BGG users collections by using a search function that you will add to your app.
+For this module you will download a shell MVC app and follow a step by step guide to implementing the BGG API in the app.  There are two areas you will focus on in particular.  One being using the API to bring in the hot list from Boardgamegeek.com, which is a list of trending games that is updated daily.  The second area will be bringing in BGG users collections by using a search function that you will add to your app.
 
 ## Learning Outcomes
 
@@ -26,9 +26,9 @@ For this module you will download a shell MVC app and follow a step by step guid
 
 * The student will be able to use an HTML XML parser to get a desired output from the XML.
 
-* The student will understand how to use the BGG API to query the BGG database for information on users collections of “Things” from BGG and use their app to search those collections by user name. 
+* The student will understand how to use the BGG API to query the BGG database for information on users collections of “things” from BGG and use their app to search those collections by user name. 
 
-* The student will understand how to use the BGG API to access the "Hot List" of trending boardgames and display it in their app.
+* The student will understand how to use the BGG API to access the hot list of trending board games and display it in their app.
 
 
 ## Intro to API's
@@ -81,7 +81,7 @@ namespace BGGToolsMvC.Models
 
 ## Creating a Hot List page
 
-On BGG, the Hot List displays the top 50 trending games for the day. Using the API, we will create a table on our page to display this information.
+On BGG, the hot list displays the top 50 trending games for the day. Using the API, we will create a table on our page to display this information.
 
 In our program, all API calls are handled in the HomeController and then handed off to the view. In Controllers/HomeController.cs we will add a const to make referring to the API URL easier going forward. All API calls are started at this URL with any additional call information appended.
 
@@ -148,13 +148,13 @@ Next we will create our Views/Home/HotList.cshtml
 
 This code loads the list of THING we sent to the view from the HomeController using @model allowing us to access any attribute by calling @thing. We loop through the list and create a HTML table.
 
-At this point you should be able to run the program and navigate to the Hot List page. It should look similar to this:
+At this point you should be able to run the program and navigate to the hot list page. It should look similar to this:
 
 ![image](https://user-images.githubusercontent.com/77300086/200150788-5f1cc87e-ad7e-4c7b-98e8-5cf1570ec1d9.png) 
 
 ## Creating a "thing" detail page
 
-Now that our Hot List works, we want to be able to view more information on a specific board game. Return to Controllers/HomeController.cs and modify and code for the Thing() method.
+Now that our hot list works, we want to be able to view more information on a specific board game. Return to Controllers/HomeController.cs and modify and code for the Thing() method.
 
 ```csharp
         [Route("Home/Thing/{id}")]
@@ -218,7 +218,7 @@ Add the following code for Views/Home/Thing.cshtml.
 </div>
 ```
 
-Similar to our Hot List view, this loads the thing we created in the HomeController and displays the information however we choose using @Model.
+Similar to our hot list view, this loads the thing we created in the HomeController and displays the information however we choose using @Model.
 
 We can test the thing detail page by running the application and navigating to /home/thing/316554 in the web browser. The number on the end corresponds to a ThingID in the BGG database.
 
@@ -275,7 +275,7 @@ The final view we will demonstrate is a user collection. Return to Controllers/H
         }
 ```
 
-Our CollectionView API method uses a similar pattern to our Hot List and thing detail pages. The main difference is the amount of error checking we must do this time. We are going to use a HTML form in our view to search the user so we prefix the method with [HttpGet]. If no userName is submitted to the page, we can skip call the API. If a userName is sent, we create a list of things and load the XmlDocument using the API syntax. [(example here)](https://api.geekdo.com/xmlapi2/collection?username=freelancermike)
+Our CollectionView API method uses a similar pattern to our hot list and thing detail pages. The main difference is the amount of error checking we must do this time. We are going to use a HTML form in our view to search the user so we prefix the method with [HttpGet]. If no userName is submitted to the page, we can skip call the API. If a userName is sent, we create a list of things and load the XmlDocument using the API syntax. [(example here)](https://api.geekdo.com/xmlapi2/collection?username=freelancermike)
 
 If a user is loaded and has no errors; we loop through the nodes, add them to our thing list, and send the list to the View. If a user is selected that doesn't exist [(example here)](https://api.geekdo.com/xmlapi2/collection?username=nouserhere) we send that error message to our view using the ViewBag. Additionally, sometimes the API needs a moment to cache a users collection and we also check for that error message. 
 
@@ -294,4 +294,36 @@ Add the following code to Views/Home/CollectionView.cshtml
 <hr />
 ```
 
+The first half of the code retrieves the list of things we created in HomeController and creates the input form to search for a user. Add this additional code below.
 
+```HTML+Razor
+@if (Model != null)
+{
+    @if (ViewBag.ErrorMessage != null)
+    {
+        <div class="alert alert-danger">@ViewBag.ErrorMessage</div>
+    }
+    @if (ViewBag.ErrorMessage == null)
+    {
+        <h1>@ViewBag.UserName</h1>
+        <table class="table table-hover table-responsive">
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Published</th>
+            </tr>
+
+            @foreach (Thing thing in Model)
+            {
+                <tr>
+                    <td><a asp-area="" asp-controller="Home" asp-action="Thing" asp-route-id="@thing.ThingId">@thing.ThingId</a></td>
+                    <td>@thing.Name</td>
+                    <td>@thing.YearPublished</td>
+                </tr>
+            }
+        </table>
+    }
+}
+```
+
+First we check if a userName was already submitted. If so, we check if a ErrorMessage was returned and display it if so. If there was not an error, we display the returned list of things in a table format similar to our hot list. This time, we turn the ThingID into a URL that links to our thing detail page.
