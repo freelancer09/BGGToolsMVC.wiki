@@ -6,7 +6,7 @@ This training module will cover how the BGG API can be used to enhance your ASP.
 
 # Requirements
 
-* Microsoft Visual Studio.  [Can be downloaded here.](https://visualstudio.microsoft.com/downloads/)
+* Microsoft Visual Studio.  [Downloaded here.](https://visualstudio.microsoft.com/downloads/)
 
 * A basic understanding of C#, HTML, CSS and JavaScript.
 
