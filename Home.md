@@ -12,7 +12,7 @@ The value of APIs has become apparent and in some cases comprise a large amount 
 # Introduction to the BGG XML API
 [BoardGameGeek](https://boardgamegeek.com/) (BGG) is a community based website for all things board game. Users can create a profile and log their own game collection, share it with others, participate in live discussion forums, read reviews and much more.
 
-The BGG XML API allows access to a broad spectrum of board game information. The BGG database contains objects that represent physical games. They refer to these objects as "things". Things can include, board games, expansions, accessories, video games, books and periodicals. Queries to the API are returned as XML documents.
+The BGG XML API allows access to a broad spectrum of board game information. The BGG database contains objects that represent physical games. They refer to these objects as "things". Things can include board games, expansions, accessories, video games, books, and periodicals. Queries to the API are returned as XML documents.
 
 [Learn more about the BGG XML API](https://boardgamegeek.com/wiki/page/BGG_XML_API2)
 
