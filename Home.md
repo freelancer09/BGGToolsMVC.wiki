@@ -9,6 +9,8 @@ API's also offer a level of security because the data on the application users d
 The value of API's has become apparent and in many cases comprise are large amount of business' revenue. 
 
 # Training Module
+For this training module you will download a shell ASP.NET Core MVC app and follow a step by step guide to implement the BGG API in the app.
+
 
 
 # Training Module Assessment
