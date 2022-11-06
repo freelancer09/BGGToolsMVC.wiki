@@ -9,19 +9,30 @@ Application Program Interfaces, more commonly known as APIs, are a way for diffe
 APIs also offer a level of security because the data on the application users device is never fully exposed and that is the same for the server the API is accessing. Data is transferred in small packets that share only what is necessary.
 The value of APIs has become apparent and in some cases comprise a large amount of business' revenue. 
 
+# Introduction to XPath
+XPath (XML Path Language) is an expression language that supports the query of XML documents. It was defined by the World Wide Web Consortium (W3C). It is used to compute values from the context of an XML document and is supported in many programming languages including C# and JavaScript.
+
+[Learn more about XPath](https://www.w3schools.com/xml/xpath_intro.asp)
+
 # Introduction to the BGG XML API
 [BoardGameGeek](https://boardgamegeek.com/) (BGG) is a community based website for all things board game. Users can create a profile and log their own game collection, share it with others, participate in live discussion forums, read reviews and much more.
 
-The BGG XML API allows access to a broad spectrum of board game information. The BGG database contains objects that represent physical games. They refer to these objects as "things". Things can include board games, expansions, accessories, video games, books, and periodicals. Queries to the API are returned as XML documents.
+The BGG XML API allows access to a broad spectrum of board game information. The BGG database contains objects that represent physical games. They refer to these objects as "things". ThingTypes include board games, expansions, accessories, video games, books, and periodicals. Queries to the API are returned as XML documents.
 
 [Learn more about the BGG XML API](https://boardgamegeek.com/wiki/page/BGG_XML_API2)
 
 [BGG XML API Terms of Use](https://boardgamegeek.com/wiki/page/XML_API_Terms_of_Use#)
 
-# Introduction to XPath
-XPath (XML Path Language) is an expression language that supports the query of XML documents. It was defined by the World Wide Web Consortium (W3C). It is used to compute values from the context of an XML document and is supported in many programming languages including C# and JavaScript.
+# BGG XML API Syntax
+For all of the parameters mentioned below, the first parameter you list follows a ? (question mark), and each subsequent parameter follows an & (ampersand).
 
-[Learn more about XPath](https://www.w3schools.com/xml/xpath_intro.asp)
+## Root Path
+API queries can be made on any of the following domains:
+* https://boardgamegeek.com/xmlapi2/
+* https://rpggeek.com/xmlapi2/
+* https://videogamegeek.com/xmlapi2/
+* https://api.geekdo.com/xmlapi2/
+
 
 # Training Module
 For this training module you will download a shell ASP.NET Core MVC app and follow a step by step guide to implement the BGG API in the app.
