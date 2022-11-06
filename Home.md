@@ -2,6 +2,7 @@
 
 ![imageedit_1_6077642940](https://user-images.githubusercontent.com/89822682/200003481-33ab08b9-63c8-4c6f-b490-3acfea582deb.png)
 
+The following pages contain everything you need to get started with the BGG XML API.
 
 # Introduction to APIs
 Application Program Interfaces, more commonly known as APIs, are a way for different apps to to communicate with each other via a set of definitions and protocols. As an example, one of the most commonly used APIs is the Google Maps API.  Apps like Zillow, Uber, and Lyft all use the Google Maps API to bring in map information to work within their own apps and enhance the users experience.
@@ -9,7 +10,9 @@ APIs also offer a level of security because the data on the application users de
 The value of APIs has become apparent and in some cases comprise a large amount of business' revenue. 
 
 # Introduction to the BGG API
-The BGG API allows access to a broad spectrum of board game information. The BGG database contains objects that represent physical games. They refer to these objects as "things". Things can include, board games, expansions, accessories, video games, books and periodicals. Users can sign up for a BGG account and track their own collection of board games in the BGG database.
+[BoardGameGeek](https://boardgamegeek.com/) (BGG) is a community based website for all things board game. Users can create a profile and log their own game collection, share it with others, participate in live discussion forums, read reviews and much more.
+
+The BGG API allows access to a broad spectrum of board game information. The BGG database contains objects that represent physical games. They refer to these objects as "things". Things can include, board games, expansions, accessories, video games, books and periodicals. 
 
 # Training Module
 For this training module you will download a shell ASP.NET Core MVC app and follow a step by step guide to implement the BGG API in the app.
