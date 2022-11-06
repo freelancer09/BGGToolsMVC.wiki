@@ -1,4 +1,4 @@
-# Welcome to the Boardgame Geek wiki!
+# Welcome to the BoardGameGeek API wiki!
 
 
 ![imageedit_1_6077642940](https://user-images.githubusercontent.com/89822682/200003481-33ab08b9-63c8-4c6f-b490-3acfea582deb.png)
@@ -35,13 +35,14 @@ Application Program interfaces, more commonly known as API's are a way for diffe
 API's also offer a level of security because the data on the application users device is never fully exposed and that is the same for the server the API is accessing. Data is transferred in small packets that share only what is necessary.
 The value of API's has become apparent and in many cases comprise are large amount of business' revenue. 
 
-## Let's begin by downloading the shell applications here:    
+## Let's begin by downloading the shell applications here:
+[https://github.com/freelancer09/BGGToolsMVC-starter](https://github.com/freelancer09/BGGToolsMVC-starter)    
 
 ## Creating a model to store a "Thing".
 
 The BGG API allows access to a broad spectrum of board game information.  In this module focus the focus will be on just two of the many accessible parts of BGG.  We will start with the game objects themselves.
 
- The BGG database contains objects that represent physical games.  They refer to these objects as "Things".  Things can include, board games, expansions, accessories, video games, books and periodicals. BGG users can create their own collections of board games and store them as things in the BGG database.
+The BGG database contains objects that represent physical games.  They refer to these objects as "Things".  Things can include, board games, expansions, accessories, video games, books and periodicals. BGG users can create their own collections of board games and store them as things in the BGG database.
 
 Begin by creating a new class and name it Thing.cs.  Use the following properties for the Thing model:    
 
