@@ -81,6 +81,16 @@ namespace BGGToolsMvC.Models
 ## Creating a Hot List page
 
 On BGG, the Hot List displays the top 50 trending games for the day. Using the API, we will create a table on our page to display this information.
+
+In Controllers/HomeController.cs we will add a const to make referring to the API URL easier going forward. All API calls are started at this URL with any additional call information appended.
+
+'''csharp
+    public class HomeController : Controller
+    {
+        private IWebHostEnvironment Environment;
+
+        const string BGG_API_URL = "https://api.geekdo.com/xmlapi2/";
+'''
    
 ## Creating the views for your application
 
