@@ -1,6 +1,4 @@
-# BoardGameGeek.com XML API Training Module
-
-## Requirements:
+# Requirements:
 
 * Microsoft Visual Studio.  [Can be downloaded here.](https://visualstudio.microsoft.com/downloads/)
 
@@ -9,7 +7,7 @@
 * Familiarity with ASP.NET Core MVC applications
 
 
-## BGG Training Module Overview
+# BGG Training Module Overview
 
 In the training module you will get an introduction to the Boardgamegeek.com (BGG) API.
 
@@ -17,7 +15,7 @@ This training module will cover what an API is and how they can be used to enhan
  
 For this module you will download a shell MVC app and follow a step by step guide to implementing the BGG API in the app.  There are two areas you will focus on in particular.  One being using the API to bring in the hot list from Boardgamegeek.com, which is a list of trending games that is updated daily.  The second area will be bringing in BGG users collections by using a search function that you will add to your app.
 
-## Learning Outcomes
+# Learning Outcomes
 
 * The student will gain a better understanding of what an API is and demonstrate that knowledge.
 
@@ -27,12 +25,12 @@ For this module you will download a shell MVC app and follow a step by step guid
 
 * The student will understand how to use the BGG API to access the hot list of trending board games and display it in their app.
 
-## Getting started
+# Getting started
 * [Download the starting application here.](https://github.com/freelancer09/BGGToolsMVC-starter)
 * Open Visual Studio.
 * Open the downloaded application. 
 
-## Creating a model to store a "thing".
+# Creating a model to store a "thing".
 
 The BGG API allows access to a broad spectrum of board game information.  In this module focus the focus will be on just two of the many accessible parts of BGG.  We will start with the game objects themselves.
 
@@ -70,7 +68,7 @@ namespace BGGToolsMvC.Models
 }            
 ```
 
-## Creating a hot list page
+# Creating a hot list page
 
 On BGG, the hot list displays the top 50 trending games for the day. Using the API, we will create a table on our page to display this information.
 
@@ -143,7 +141,7 @@ At this point you should be able to run the program and navigate to the hot list
 
 ![image](https://user-images.githubusercontent.com/77300086/200150788-5f1cc87e-ad7e-4c7b-98e8-5cf1570ec1d9.png) 
 
-## Creating a "thing" detail page
+# Creating a "thing" detail page
 
 Now that our hot list works, we want to be able to view more information on a specific board game. Return to Controllers/HomeController.cs and modify and code for the Thing() method.
 
@@ -215,7 +213,7 @@ We can test the thing detail page by running the application and navigating to /
 
 ![image](https://user-images.githubusercontent.com/77300086/200151443-8917d5e6-3baf-41ae-a6d9-2d60c4bd9632.png)
 
-## Creating a collection view page
+# Creating a collection view page
 
 The final view we will demonstrate is a user collection. Return to Controllers/HomeController.cs and modify the CollectionView() method.
 
