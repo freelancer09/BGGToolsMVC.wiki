@@ -37,12 +37,43 @@ There are many commands and parameters available but we are only going to highli
 
 For all of the parameters mentioned below, the first parameter you list follows a ? (question mark), and each subsequent parameter follows an & (ampersand).
 
-### THING Items
-Base URL: /xmlapi2/thing?parameters
+### Thing Items
+* Base URL: /xmlapi2/thing?parameters
 
 | Parameter | Description |
 |---|---|
 | id=NNN | Specifies the id of the thing(s) to retrieve. To request multiple things with a single query, NNN can specify a comma-delimited list of ids. |
+| type=THINGTYPE | Specifies that, regardless of the type of thing asked for by id, the results are filtered by the THINGTYPE(s) specified. Multiple THINGTYPEs can be specified in a comma-delimited list. |
+
+The BGG XML API supports things of the following THINGTYPESs:
+* boardgame
+* boardgameexpansion
+* boardgameaccessory
+* videogame
+* rpgitem
+* rpgissue
+
+### Family Items
+* Base URL: /xmlapi2/family?parameters
+
+| Parameter | Description |
+|---|---|
+| id=NNN | Specifies the id of the family to retrieve. To request multiple families with a single query, NNN can specify a comma-delimited list of ids. |
+| type=FAMILYTYPE | Specifies that, regardless of the type of family asked for by id, the results are filtered by the FAMILYTPE(s) specified. Multiple FAMILYTYPEs can be specified in a comma-delimited list. |
+
+The BGG XML API supports families of the following FAMILYTYPES:
+* rpg
+* rpgperiodical
+* boardgamefamily
+
+### Users
+* Base URL: /xmlapi2/user?parameters
+
+| Parameter | Description |
+|---|---|
+| name=NAME | Specifies the user name (only one user is requestable at a time). |
+| hot=1 | Include the user's hot 10 list from their profile. Omitted if empty. |
+| top=1 | Include the user's top 10 list from their profile. Omitted if empty. |
 
 
 # Training Module
