@@ -275,3 +275,5 @@ The final view we will demonstrate is a user collection. Return to Controllers/H
         }
 ```
 
+Our CollectionView API method uses a similar pattern to our Hot List and thing detail pages. The main difference is the amount of error checking we must do this time. We are going to use a HTML form in our view to search the user so we prefix the method with [HttpGet]. If no userName is submitted to the page, we can skip call the API. If a userName is sent, we create a list of things and load the XmlDocument using the API syntax. [(example here)](https://api.geekdo.com/xmlapi2/collection?username=freelancermike)
+
