@@ -33,12 +33,16 @@ API queries can be made on any of the following domains:
 * https://api.geekdo.com/xmlapi2/
 
 ## Commands
+There are many commands and parameters available but we are only going to highlight a few here. See the official [API wiki](https://boardgamegeek.com/wiki/page/BGG_XML_API2) for a full list.
+
 For all of the parameters mentioned below, the first parameter you list follows a ? (question mark), and each subsequent parameter follows an & (ampersand).
 
 ### THING Items
 Base URL: /xmlapi2/thing?parameters
 
-
+| Parameter | Description |
+|---|---|
+| id=NNN | Specifies the id of the thing(s) to retrieve. To request multiple things with a single query, NNN can specify a comma-delimited list of ids. |
 
 
 # Training Module
