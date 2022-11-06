@@ -7,7 +7,9 @@ The following pages contain everything you need to get started with the BGG XML 
 # Introduction to APIs
 Application Program Interfaces, more commonly known as APIs, are a way for different apps to to communicate with each other via a set of definitions and protocols. As an example, one of the most commonly used APIs is the Google Maps API.  Apps like Zillow, Uber, and Lyft all use the Google Maps API to bring in map information to work within their own apps and enhance the users experience.
 APIs also offer a level of security because the data on the application users device is never fully exposed and that is the same for the server the API is accessing. Data is transferred in small packets that share only what is necessary.
-The value of APIs has become apparent and in some cases comprise a large amount of business' revenue. 
+The value of APIs has become apparent and in some cases comprise a large amount of business' revenue.
+
+[Learn more about APIs](https://en.wikipedia.org/wiki/API) 
 
 # Introduction to XPath
 XPath (XML Path Language) is an expression language that supports the query of XML documents. It was defined by the World Wide Web Consortium (W3C). It is used to compute values from the context of an XML document and is supported in many programming languages including C# and JavaScript.
