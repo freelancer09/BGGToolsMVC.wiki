@@ -47,7 +47,7 @@ The BGG API allows access to a broad spectrum of board game information.  In thi
 The BGG database contains objects that represent physical games.  They refer to these objects as "Things".  Things can include, board games, expansions, accessories, video games, books and periodicals. BGG users can create their own collections of board games and store them as things in the BGG database.
 
 Begin by editing Models/Thing.cs.  This is some of the information available to us in the API. We will only be using part of what is offered in this demonstration. Use the following code for the Thing model:    
-
+```asp.net
         public int ThingId { get; set; }
 
         public string Name { get; set; }
@@ -69,6 +69,10 @@ Begin by editing Models/Thing.cs.  This is some of the information available to 
         public int MaxPlayTime { get; set; }
 
         public int MinAge { get; set; }            
+
+## Creating a Hot List page
+
+On BGG, the Hot List displays the top 50 trending games for the day. Using the API, we will create a table on our page to display this information.
    
 ## Creating the views for your application
 
