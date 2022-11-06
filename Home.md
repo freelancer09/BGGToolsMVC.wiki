@@ -75,6 +75,21 @@ The BGG XML API supports families of the following FAMILYTYPES:
 | hot=1 | Include the user's hot 10 list from their profile. Omitted if empty. |
 | top=1 | Include the user's top 10 list from their profile. Omitted if empty. |
 
+### Collection
+* Base URL: /xmlapi2/collection?parameters
+
+| Parameter | Description |
+|---|---|
+| username=NAME | Name of the user to request the collection for. |
+| subtype=TYPE | Specifies which collection you want to retrieve. TYPE may be boardgame, boardgameexpansion, boardgameaccessory, rpgitem, rpgissue, or videogame; the default is boardgame |
+| excludesubtype=TYPE | Specifies which subtype you want to exclude from the results. |
+
+### Hot Items
+* Base URL: /xmlapi2/hot?parameter
+
+| Parameter | Description |
+|---|---|
+| type=TYPE | Valid types include: boardgame, rpg, videogame, boardgameperson, rpgperson, boardgamecompany, rpgcompany, and videogamecompany |
 
 # Training Module
 For this training module you will download a shell ASP.NET Core MVC app and follow a step by step guide to implement the BGG API in the app.
