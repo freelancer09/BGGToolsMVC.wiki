@@ -10,6 +10,6 @@ The value of API's has become apparent and in many cases comprise are large amou
 
 # Creators
 This training module was created by:
-* [Sam Kittendorf](https://github.com/)
+* [Sam Kittendorf](https://github.com/Skitten168)
 * [Michael McLaughlin](https://github.com/freelancer09/)
-* [James Olszewski](https://github.com/)
+* [James Olszewski](https://github.com/trukhaibit)
