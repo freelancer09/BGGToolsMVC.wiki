@@ -42,6 +42,8 @@ For all of the parameters mentioned below, the first parameter you list follows 
 ### Thing Items
 * Base URL: /xmlapi2/thing?parameters
 
+In the BGG database, any physical, tangible product is called a thing.
+
 | Parameter | Description |
 |---|---|
 | id=NNN | Specifies the id of the thing(s) to retrieve. To request multiple things with a single query, NNN can specify a comma-delimited list of ids. |
@@ -58,6 +60,8 @@ The BGG XML API supports things of the following THINGTYPESs:
 ### Family Items
 * Base URL: /xmlapi2/family?parameters
 
+In the BGG database, more abstract or esoteric concepts are represented by something called a family.
+
 | Parameter | Description |
 |---|---|
 | id=NNN | Specifies the id of the family to retrieve. To request multiple families with a single query, NNN can specify a comma-delimited list of ids. |
@@ -71,6 +75,8 @@ The BGG XML API supports families of the following FAMILYTYPES:
 ### Users
 * Base URL: /xmlapi2/user?parameters
 
+You can request basic public profile information about a user.
+
 | Parameter | Description |
 |---|---|
 | name=NAME | Specifies the user name (only one user is requestable at a time). |
@@ -79,6 +85,8 @@ The BGG XML API supports families of the following FAMILYTYPES:
 
 ### Collection
 * Base URL: /xmlapi2/collection?parameters
+
+Request details about a user's collection.
 
 | Parameter | Description |
 |---|---|
@@ -89,10 +97,21 @@ The BGG XML API supports families of the following FAMILYTYPES:
 ### Hot Items
 * Base URL: /xmlapi2/hot?parameter
 
+You can retrieve the list of most active items on the site.
+
 | Parameter | Description |
 |---|---|
-| type=TYPE | Valid types include: boardgame, rpg, videogame, boardgameperson, rpgperson, boardgamecompany, rpgcompany, and videogamecompany |
+| type=HOTTYPE | Type of thing you want hot list information for.  |
 
+The BGG XML API supports things of the following HOTTYPESs:
+* boardgame
+* rpg
+* videogame
+* boardgameperson
+* rpgperson
+* boardgamecompany
+* rpgcompany
+* videogamecompany
 # Training Module
 For this training module you will download a shell ASP.NET Core MVC app and follow a step by step guide to implement the BGG API in the app.
 
