@@ -277,3 +277,21 @@ The final view we will demonstrate is a user collection. Return to Controllers/H
 
 Our CollectionView API method uses a similar pattern to our Hot List and thing detail pages. The main difference is the amount of error checking we must do this time. We are going to use a HTML form in our view to search the user so we prefix the method with [HttpGet]. If no userName is submitted to the page, we can skip call the API. If a userName is sent, we create a list of things and load the XmlDocument using the API syntax. [(example here)](https://api.geekdo.com/xmlapi2/collection?username=freelancermike)
 
+If a user is loaded and has no errors; we loop through the nodes, add them to our thing list, and send the list to the View. If a user is selected that doesn't exist [(example here)](https://api.geekdo.com/xmlapi2/collection?username=nouserhere) we send that error message to our view using the ViewBag. Additionally, sometimes the API needs a moment to cache a users collection and we also check for that error message. 
+
+Add the following code to Views/Home/CollectionView.cshtml
+
+```HTML+Razor
+@using BGGToolsMvC.Models
+@model IEnumerable<Thing>
+
+<form asp-controller="Home" asp-action="CollectionView" method="get" class="form-inline">
+    <div class="form-group">
+        <input class="form-control" id="userName" name="userName" placeholder="Username" />
+    </div>
+    <button type="submit" class="btn btn-primary">View</button>
+</form>
+<hr />
+```
+
+
