@@ -41,7 +41,7 @@ The value of API's has become apparent and in many cases comprise are large amou
 * Open Visual Studio.
 * Open the downloaded application. 
 
-## Creating a model to store a "Thing".
+## Creating a model to store a "thing".
 
 The BGG API allows access to a broad spectrum of board game information.  In this module focus the focus will be on just two of the many accessible parts of BGG.  We will start with the game objects themselves.
 
@@ -152,4 +152,38 @@ At this point you should be able to run the program and navigate to the Hot List
 
 ![image](https://user-images.githubusercontent.com/77300086/200150788-5f1cc87e-ad7e-4c7b-98e8-5cf1570ec1d9.png) 
 
-## Creating a thing detail page
+## Creating a "thing" detail page
+
+Now that our Hot List works, we want to be able to view more information on a specific board game. Return to Controllers/HomeController.cs and modify and code for the Thing() function.
+
+```csharp
+        public IActionResult Thing(int id)
+        {
+            Thing thing = new Thing();
+
+            XmlDocument doc = new XmlDocument();
+            doc.Load(string.Concat(BGG_API_URL, "thing?id=", id));
+
+            foreach (XmlNode node in doc.SelectNodes("items/item"))
+            {
+                thing.ThingId = int.Parse(node.Attributes["id"].InnerText);
+                thing.Name = node["name"].GetAttribute("value");
+                thing.Description = node["description"].InnerText;
+                thing.Thumbnail = node["thumbnail"].InnerText;
+                thing.Image = node["image"].InnerText;
+                thing.MinPlayers = int.Parse(node["minplayers"].GetAttribute("value"));
+                thing.MaxPlayers = int.Parse(node["maxplayers"].GetAttribute("value"));
+                thing.MinPlayTime = int.Parse(node["minplaytime"].GetAttribute("value"));
+                thing.MaxPlayTime = int.Parse(node["maxplaytime"].GetAttribute("value"));
+                thing.MinAge = int.Parse(node["minage"].GetAttribute("value"));
+
+                string year = "N/A";
+                if (node["yearpublished"] != null)
+                    year = node["yearpublished"].GetAttribute("value");
+                thing.YearPublished = year;
+            }
+            return View(thing);
+        }
+```
+
+This code should look similar to the code for the HotList() function we added earlier. Instead of a list, this time we are only calling the API for a single thing and sending it to the view. We call the API URL [(example here)](https://api.geekdo.com/xmlapi2/thing?id=316554) and load it into a XmlDocument object. We then look through the nodes in the XmlDocument and add the needed information to our thing. Some information from the API is stored inside XML tags while other is stored with XML attributes and requires a different syntax to parse. If you look closely at the example API call you will see the difference. 
