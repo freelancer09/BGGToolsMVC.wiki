@@ -1,4 +1,4 @@
-# Welcome to the BoardGameGeek API wiki!
+# Welcome to the BoardGameGeek API Wiki
 
 ![imageedit_1_6077642940](https://user-images.githubusercontent.com/89822682/200003481-33ab08b9-63c8-4c6f-b490-3acfea582deb.png)
 
@@ -7,6 +7,12 @@
 Application Program interfaces, more commonly known as API's are a way for different apps to to communicate with each other via a set of definitions and protocols. As an example, one of the most commonly used API's is the Google Maps API.  Apps like Zillow, Uber and Lyft all use the Google Maps API to bring in map information to work within their own apps and enhance the users experience.
 API's also offer a level of security because the data on the application users device is never fully exposed and that is the same for the server the API is accessing. Data is transferred in small packets that share only what is necessary.
 The value of API's has become apparent and in many cases comprise are large amount of business' revenue. 
+
+# Training Module
+
+
+# Training Module Assessment
+
 
 # Creators
 This training module was created by:
