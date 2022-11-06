@@ -35,8 +35,10 @@ Application Program interfaces, more commonly known as API's are a way for diffe
 API's also offer a level of security because the data on the application users device is never fully exposed and that is the same for the server the API is accessing. Data is transferred in small packets that share only what is necessary.
 The value of API's has become apparent and in many cases comprise are large amount of business' revenue. 
 
-## Let's begin by downloading the shell applications here:
-[https://github.com/freelancer09/BGGToolsMVC-starter](https://github.com/freelancer09/BGGToolsMVC-starter)    
+## Getting started
+* [Download the starting application here.](https://github.com/freelancer09/BGGToolsMVC-starter)
+* Open Visual Studio.
+* Open the downloaded application. 
 
 ## Creating a model to store a "Thing".
 
