@@ -127,7 +127,7 @@ Next we will create our Views/Home/HotList.cshtml
 @using BGGToolsMvC.Models
 @model IEnumerable<Thing>
 
-<h1>@ViewData["Title"]</h1>
+<h1>Hot List</h1>
 <table class="table table-hover table-responsive">
     <tr>
         <th>ID</th>
@@ -144,6 +144,13 @@ Next we will create our Views/Home/HotList.cshtml
     }
 </table>
 ```
+
+This code loads the list of THING we sent to the view from the HomeController using @model allowing us to access any attribute by calling @thing. We loop through the list and create a HTML table.
+
+At this point you should be able to run the program and navigate to the Hot List page. It should look similar to this:
+
+![image](https://user-images.githubusercontent.com/77300086/200150788-5f1cc87e-ad7e-4c7b-98e8-5cf1570ec1d9.png)
+
    
 ## Creating the views for your application
 
