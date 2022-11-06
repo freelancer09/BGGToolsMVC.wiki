@@ -9,6 +9,7 @@ APIs also offer a level of security because the data on the application users de
 The value of APIs has become apparent and in some cases comprise a large amount of business' revenue. 
 
 # Introduction to the BGG API
+The BGG API allows access to a broad spectrum of board game information. The BGG database contains objects that represent physical games. They refer to these objects as "things". Things can include, board games, expansions, accessories, video games, books and periodicals. Users can sign up for a BGG account and track their own collection of board games in the BGG database.
 
 # Training Module
 For this training module you will download a shell ASP.NET Core MVC app and follow a step by step guide to implement the BGG API in the app.
