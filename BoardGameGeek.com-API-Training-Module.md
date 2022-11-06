@@ -157,6 +157,7 @@ At this point you should be able to run the program and navigate to the Hot List
 Now that our Hot List works, we want to be able to view more information on a specific board game. Return to Controllers/HomeController.cs and modify and code for the Thing() function.
 
 ```csharp
+        [Route("Home/Thing/{id}")]
         public IActionResult Thing(int id)
         {
             Thing thing = new Thing();
@@ -186,4 +187,39 @@ Now that our Hot List works, we want to be able to view more information on a sp
         }
 ```
 
-This code should look similar to the code for the HotList() function we added earlier. Instead of a list, this time we are only calling the API for a single thing and sending it to the view. We call the API URL [(example here)](https://api.geekdo.com/xmlapi2/thing?id=316554) and load it into a XmlDocument object. We then look through the nodes in the XmlDocument and add the needed information to our thing. Some information from the API is stored inside XML tags while other is stored with XML attributes and requires a different syntax to parse. If you look closely at the example API call you will see the difference. 
+This code should look similar to the code for the HotList() function we added earlier. Instead of a list, this time we are only calling the API for a single thing and sending it to the view. We call the API URL [(example)](https://api.geekdo.com/xmlapi2/thing?id=316554) and load it into a XmlDocument object. We then look through the nodes in the XmlDocument and add the needed information to our thing. Some information from the API is stored inside XML tags while others are stored with XML attributes and requires a different syntax to parse. If you look closely at the example API call you will see the difference. Additionally, we are adding a custom route for this view.
+
+Add the following code for Views/Home/Thing.cshtml.
+
+```HTML+Razor
+@using BGGToolsMvC.Models
+@model Thing
+
+<h1>@Model.Name</h1> (@Model.YearPublished)
+<hr />
+<div class="row">
+    <div class="col-md-4 border">
+        @Model.MinPlayers - @Model.MaxPlayers Players
+    </div>
+    <div class="col-md-4 border">
+        @Model.MinPlayTime - @Model.MaxPlayTime Min
+    </div>
+    <div class="col-md-4 border">
+        Age: @Model.MinAge +
+    </div>
+</div>
+<div class="row">
+    <div class="col-md-4 border">
+        <img src="@Model.Image" class="img-fluid" />
+    </div>
+    <div class="col-md-8 border">
+        @Model.Description
+    </div>
+</div>
+```
+
+Similar to our Hot List view, this loads the thing we created in the HomeController and displays the information however we choose using @Model.
+
+We can test the thing detail page by running the application and navigating to /home/thing/316554 in the web browser. The number on the end corresponds to a ThingID in the BGG database.
+
+![image](https://user-images.githubusercontent.com/77300086/200151443-8917d5e6-3baf-41ae-a6d9-2d60c4bd9632.png)
