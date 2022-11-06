@@ -1,4 +1,4 @@
-# Requirements:
+# Requirements
 
 * Microsoft Visual Studio.  [Can be downloaded here.](https://visualstudio.microsoft.com/downloads/)
 
@@ -30,7 +30,7 @@ For this module you will download a shell MVC app and follow a step by step guid
 * Open Visual Studio.
 * Open the downloaded application. 
 
-# Creating a model to store a "thing".
+# Creating a model to store a "thing"
 
 The BGG API allows access to a broad spectrum of board game information.  In this module focus the focus will be on just two of the many accessible parts of BGG.  We will start with the game objects themselves.
 
