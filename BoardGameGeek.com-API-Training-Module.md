@@ -7,7 +7,7 @@ In the training module you will get an introduction to the Boardgamegeek.com (BG
 
 ## Requirements:
 
-* The text editor Visual Studio.  Can be downloaded here: https://visualstudio.microsoft.com/downloads/
+* Microsoft Visual Studio.  [Can be downloaded here.](https://visualstudio.microsoft.com/downloads/)
 
 * A basic understanding of C#, HTML, CSS and JavaScript.
 
@@ -151,3 +151,4 @@ At this point you should be able to run the program and navigate to the Hot List
 
 ![image](https://user-images.githubusercontent.com/77300086/200150788-5f1cc87e-ad7e-4c7b-98e8-5cf1570ec1d9.png) 
 
+## Creating a thing detail page
