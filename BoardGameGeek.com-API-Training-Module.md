@@ -11,7 +11,7 @@ In the training module you will get an introduction to the Boardgamegeek.com (BG
 
 * A basic understanding of C#, HTML, CSS and JavaScript.
 
-* Familiarity with ASP.NET CORE MVC applications
+* Familiarity with ASP.NET Core MVC applications
 
 
 ## BGG Training Module Overview
