@@ -327,3 +327,8 @@ The first half of the code retrieves the list of things we created in HomeContro
 ```
 
 First we check if a userName was already submitted. If so, we check if a ErrorMessage was returned and display it if so. If there was not an error, we display the returned list of things in a table format similar to our hot list. This time, we turn the ThingID into a URL that links to our thing detail page.
+
+![image](https://user-images.githubusercontent.com/77300086/200152129-ac84f858-2af4-4cc5-8d36-12d836bf5790.png)
+
+![image](https://user-images.githubusercontent.com/77300086/200152137-c59410e1-f59a-4133-9c9d-3ee83619c6f6.png)
+
