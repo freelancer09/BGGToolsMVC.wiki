@@ -118,6 +118,8 @@ Further down in Controllers/HomeController.cs we will modify the HotList() funct
             return View(things);
         }
 ```
+
+This function creates a list of type THING to store our hot list and sends it to the view. First the API URL for [the hot list](https://api.geekdo.com/xmlapi2/hot) is loaded into a XmlDocument object. You can visit the URL in your web browser to see how the information is stored. We then loop through all nodes in the XmlDocument to add them to our list of THING, checking for problematic null values. 
    
 ## Creating the views for your application
 
